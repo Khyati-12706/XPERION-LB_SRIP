@@ -1,0 +1,42 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: lb-app
+  labels:
+    app: lb-app
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: lb-app
+  template:
+    metadata:
+      labels:
+        app: lb-app
+    spec:
+      containers:
+      - name: lb-app
+        image: lb-app:latest
+        imagePullPolicy: Never
+        ports:
+        - containerPort: 5000
+        resources:
+          requests:
+            memory: "64Mi"
+            cpu: "100m"
+          limits:
+            memory: "128Mi"
+            cpu: "200m"
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: lb-app-service
+spec:
+  selector:
+    app: lb-app
+  ports:
+  - protocol: TCP
+    port: 80
+    targetPort: 5000
+  type: NodePort

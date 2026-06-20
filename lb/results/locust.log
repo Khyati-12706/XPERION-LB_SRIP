@@ -1,0 +1,3 @@
+[2026-05-24 12:21:16,476] HP/INFO/locust.main: Starting Locust 2.44.0
+[2026-05-24 12:21:16,483] HP/INFO/locust.main: Run time limit set to 120 seconds
+[2026-05-24 12:21:16,492] HP/INFO/locust.runners: Ramping to 100 users at a rate of 10.00 per second

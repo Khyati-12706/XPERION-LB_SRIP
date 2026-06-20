@@ -1,0 +1,5 @@
+Method,Latency_mean,Latency_std,Energy_mean,Energy_std,SLA_mean,SLA_std,Reward_mean,Reward_std
+Round Robin,50.21,0.0,152.6,0.0,0.0,0.0,0.1368,0.0
+Least Connection,45.6,0.0,144.4,0.0,0.0,0.0,0.1357,0.0
+PPO,50.25,0.22,152.7,0.4,0.0,0.0,0.1369,0.0001
+SAC,50.04,0.2,152.3,0.4,0.0,0.0,0.1368,0.0

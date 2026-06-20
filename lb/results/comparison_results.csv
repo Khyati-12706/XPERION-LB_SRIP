@@ -1,0 +1,4 @@
+Method,Avg Reward,Avg Latency (ms),Avg Energy (W),SLA Violation Rate
+Round Robin,0.0991,40.59,176.4,0.0%
+Least Connection,0.1231,36.43,161.14,0.0%
+PPO Agent (Ours),0.1012,39.65,175.18,0.0%
